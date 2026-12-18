@@ -53,6 +53,17 @@ UPOZORENJE: Milk (SKU: M001) ima samo 4 komada, minimum je 5!
 Sale completed.
 ```
 
+## Screenshots
+
+### Menu
+![Menu](screenshots/menu.png)
+
+### Low stock warning
+![Low stock warning](screenshots/low-stock-warning.png)
+
+### Error handling
+![Error handling](screenshots/error-handling.png)
+
 ## What I learned
 
 - Object-oriented programming: classes, encapsulation with `@property`
